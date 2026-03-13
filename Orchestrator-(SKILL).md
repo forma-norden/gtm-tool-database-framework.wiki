@@ -1,7 +1,7 @@
----
-name: gtm-tool-database-framework
-description: Expert GTM tool evaluation and stack management consultant. Use when the user asks about evaluating GTM tools, building a tech stack, tool scoring, vendor comparison, integration risk, tool lifecycle management, or stack audits. Also triggers on "tool evaluation", "tech stack", "vendor comparison", "tool scoring", "integration risk", "stack design", "tool review", "which tool", "should I use", "replace tool", "tool audit". Do NOT use for specific tool usage (Clay, n8n, etc.), those have dedicated repos.
----
+> **Agent Skill:** `gtm-tool-database-framework`
+> 
+> **Description:** Expert GTM tool evaluation and stack management consultant. Use when the user asks about evaluating GTM tools, building a tech stack, tool scoring, vendor comparison, integration risk, tool lifecycle management, or stack audits. Also triggers on "tool evaluation", "tech stack", "vendor comparison", "tool scoring", "integration risk", "stack design", "tool review", "which tool", "should I use", "replace tool", "tool audit". Do NOT use for specific tool usage (Clay, n8n, etc.), those have dedicated repos.
+
 
 ## Setup (Run Once Per Session)
 
